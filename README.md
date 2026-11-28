@@ -1,16 +1,127 @@
-# React + Vite
+# Trimrr – URL Shortener
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+<p align="center">
+  A simple and modern URL shortener built with React, Tailwind CSS, and Supabase.
+</p>
 
-Currently, two official plugins are available:
+Trimrr makes long URLs shorter, easier to share, and easier to manage. It allows users to create shortened links, access them through a dashboard, generate QR codes, and track visitor activity through link analytics.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **URL Shortening:** Convert long URLs into short, shareable links.
+- **User Authentication:** Create an account and sign in securely using Supabase Auth.
+- **Dashboard:** Manage and search your shortened links in one place.
+- **QR Code Generation:** Automatically generate a QR code for each shortened URL.
+- **Click Analytics:** Track the total number of visits to your shortened links.
+- **Device Insights:** See which device types visitors use to open your links.
+- **Location Insights:** View visitor city and country information when available.
+- **Link Redirection:** Automatically redirect visitors to the original destination.
+- **Responsive UI:** A clean interface designed with Tailwind CSS.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the Oxlint configuration
+| Technology | Purpose |
+|---|---|
+| React | Building the user interface |
+| JavaScript (JSX) | Application logic |
+| Vite | Development server and build tool |
+| Tailwind CSS v4 | Styling and responsive design |
+| Supabase | Authentication and database |
+| React Router | Client-side routing |
+| Lucide React | Icons |
+| QRCode | QR code generation |
+| UAParser.js | Detecting visitor device types |
+| Oxlint | Code linting |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 📁 Project Structure
+
+```text
+Url-Shortener/
+├── public/
+│   ├── favicon.svg
+│   ├── icons.svg
+│   └── logo.jpg
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   └── ui/
+│   ├── db/
+│   │   ├── apiAuth.js
+│   │   ├── apiClicks.js
+│   │   ├── apiUrls.js
+│   │   └── supabase.js
+│   ├── hooks/
+│   ├── layouts/
+│   ├── lib/
+│   ├── pages/
+│   │   ├── auth.jsx
+│   │   ├── dashboard.jsx
+│   │   ├── landingpage.jsx
+│   │   ├── link.jsx
+│   │   └── redirectlink.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── context.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd Url-Shortener-main
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Supabase
+
+Create a Supabase project and configure the required authentication and database resources.
+
+Create a `.env` file in the root directory and add your Supabase credentials:
+
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
+```
+
+Make sure the Supabase database has the `urls` and `clicks` tables and the appropriate access policies required by the application.
+
+### 5. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the application.
+
+## 📜 Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Creates a production build |
+| `npm run preview` | Previews the production build |
+| `npm run lint` | Runs Oxlint |
+
+## 📊 Analytics
+
+Trimrr provides useful insights for
